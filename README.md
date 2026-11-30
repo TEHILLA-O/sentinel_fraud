@@ -176,7 +176,6 @@ sentinel_fraud/
 - The dashboard reads PostgreSQL directly instead of going through the APIs.
 - The ML.NET model is trained on synthetic data only.
 - No precision, recall or false positive rate has been measured, because there is no labelled real data. Not measured yet.
-- There is no LICENSE file, so by default nobody else has permission to reuse the code.
 
 ## Status
 
@@ -196,4 +195,4 @@ Portfolio project. The domain, rules, idempotency and integration tests run and 
 
 ## Licence
 
-No licence file has been added yet. All rights are reserved by the author until one is chosen.
+MIT. See [LICENSE](LICENSE).
